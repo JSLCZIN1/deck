@@ -1,4 +1,4 @@
-"""Meu Deck: atalhos do Windows pelo navegador. Rode com: python deck.py"""
+
 import ctypes, json, os, secrets, socket, time
 from ctypes import wintypes
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
