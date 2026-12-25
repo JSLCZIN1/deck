@@ -1,0 +1,18 @@
+[
+  {"nome": "⏯ Tocar/pausar", "teclas": ["tocar"]},
+  {"nome":"Spotify", "abrir": "Spotify.exe"},
+  {"nome": "⏮ Anterior", "teclas": ["anterior"]},
+  {"nome": "⏭ Próxima", "teclas": ["proxima"]},
+  {"nome": " Volume −", "teclas": ["vol-"]},
+  {"nome": " Volume +", "teclas": ["vol+"]},
+  {"nome": " Mudo", "teclas": ["mudo"]},
+  {"nome": " Gerenciador", "teclas": ["ctrl", "shift", "esc"]},
+  {"nome": " Captura", "teclas": ["win", "shift", "s"]},
+  {"nome": " Área de trabalho", "teclas": ["win", "d"]},
+  {"nome": " Bloco de notas", "abrir": "notepad.exe"},
+  {"nome": " YouTube", "abrir": "https://youtube.com"},
+  {"nome": " Bloquear PC", "acao": "bloquear"},
+  {"nome": " Vs Code", "abrir": "vscode://"},
+  {"nome": " Instagram", "abrir": "https://www.instagram.com/"},
+  {"nome": "Google", "abrir": "https://www.google.com/?zx=1798159677679"}
+]
